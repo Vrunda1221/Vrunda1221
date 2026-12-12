@@ -28,7 +28,7 @@
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vscode,github,powerbi" />
 </p>
----
+
 
 🎯 My Goals
 
