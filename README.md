@@ -44,6 +44,17 @@
 - GitHub: [@Vrunda1221](https://github.com/Vrunda1221)
 
 ---
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Vrunda1221&show_icons=true&theme=tokyonight" height="170"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrunda1221&layout=compact&theme=tokyonight" height="170"/>
+</p>
 
 <h3 align="center">
 ✨ Learning Every Day | Building My Future ✨
