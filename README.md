@@ -17,16 +17,17 @@
 
 ---
 
-## 💻 My Technical Skills
+## 💻 Languages & Programming
 
-- Python
-- C
-- C++
-- HTML
-- CSS
-- JavaScript
-- SQL
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,mysql" />
+</p>
 
+## 🛠️ Tools & Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,github,powerbi" />
+</p>
 ---
 
 ## 🛠️ Tools I Use
