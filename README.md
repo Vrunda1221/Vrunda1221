@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vrunda%20Vaghasiya&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+<h3 align="center">
+  💻 Computer Engineering Student | Aspiring AI Developer
+</h3>
 <h1 align="center">Hi 👋, I'm Vrunda Vaghasiya</h1>
 
 <h3 align="center">
