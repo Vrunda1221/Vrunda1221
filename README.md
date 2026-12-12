@@ -1,89 +1,117 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105E,100:090014&height=220&section=header&text=VRUNDA%20VAGHASIYA&fontSize=45&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=Aspiring%20Software%20Developer&descSize=18&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090909,100:24143D&height=180&section=header&text=VRUNDA%20VAGHASIYA&fontSize=42&fontColor=FFFFFF&animation=fade&fontAlignY=45&desc=Computer%20Engineering%20Student&descAlignY=70&descSize=17"/>
 
 <br>
 
-
-<hr>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Hello%2C+Welcome+To+My+Profile!;Diploma+Computer+Engineering+Student;Exploring+Python+%26+Artificial+Intelligence;Learning+Today%2C+Building+Tomorrow." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Exploring+AI+%26+Machine+Learning;Learning+%7C+Building+%7C+Growing"/>
 
 </div>
 
+<br>
+
 ---
 
-<h2 align="center">✦ ABOUT ME ✦</h2>
+<h2 align="center">ABOUT ME</h2>
 
 <div align="center">
 
-🎓 Diploma Computer Engineering Student
+I am Vrunda Vaghasiya, a Diploma Computer Engineering student passionate about technology and software development.
 
-💻 Aspiring Software Developer
+Currently exploring Python, Artificial Intelligence, Machine Learning and Data Analytics.
 
-🤖 Exploring Artificial Intelligence & Machine Learning
+<br>
 
-🌱 Learning Python, SQL & Power BI
+💻 Learning Programming
 
-🚀 Building Projects and Learning New Technologies
+🤖 Exploring AI & Machine Learning
+
+📊 Working with Power BI & SQL
+
+🚀 Building Projects and Growing Every Day
 
 </div>
 
+<br>
+
 ---
 
-<h2 align="center">✦ TECH SKILLS ✦</h2>
+<h2 align="center">TECHNICAL SKILLS</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,mysql,vscode,github&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,mysql&theme=dark"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Power%20BI-Learning-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 </div>
 
+<br>
+
 ---
 
-<h2 align="center">✦ CURRENT FOCUS ✦</h2>
+<h2 align="center">CURRENTLY LEARNING</h2>
 
 <div align="center">
 
-| Area | Learning |
+| Technology | Focus |
 |:---:|:---|
-| 💻 Programming | Python, C, C++ |
-| 🌐 Web Development | HTML, CSS, JavaScript |
-| 📊 Data Analytics | Power BI, SQL |
-| 🤖 AI & ML | Exploring Machine Learning |
-| 🛠️ Tools | VS Code, GitHub |
+| Python | Programming |
+| SQL | Database Management |
+| Power BI | Data Analytics |
+| Machine Learning | AI Fundamentals |
+| JavaScript | Web Development |
 
 </div>
 
+<br>
+
 ---
 
-<h2 align="center">✦ MY GOALS ✦</h2>
+<h2 align="center">MY GOALS</h2>
 
 <div align="center">
 
-✨ Improve Problem Solving
+✦ Improve Programming Skills
 
-✨ Build Real-World Projects
+✦ Build Real-World Projects
 
-✨ Explore AI & Machine Learning
+✦ Explore Artificial Intelligence
 
-✨ Become a Skilled Developer
+✦ Become a Skilled Software Developer
 
 </div>
 
+<br>
+
+---
+
+<h2 align="center">GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Vrunda1221&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=FFFFFF"/>
+
+<br><br>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrunda1221&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=FFFFFF"/>
+
+<br><br>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Vrunda1221&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
+
+</div>
+
+<br>
+
 ---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vrunda1221&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090014&title_color=B388FF&icon_color=9D65FF&text_color=FFFFFF"/>
+### Learning Every Day. Building Something Better.
 
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vrunda1221&theme=midnight-purple&hide_border=true&background=090014"/>
-
-<br><br>
-
-### ✦ Thanks For Visiting My Profile ✦
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105E,100:090014&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,100:24143D&height=100&section=footer"/>
 
 </div>
