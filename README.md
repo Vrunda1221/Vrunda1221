@@ -35,57 +35,38 @@ Currently exploring Python, Artificial Intelligence, Machine Learning and Data A
 <br>
 
 ---
+---
 
-<h2 align="center">TECHNICAL SKILLS</h2>
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,mysql&theme=dark"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Power%20BI-Learning-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+| Project | Technology | Status |
+|:---|:---|:---|
+| 📊 Data Analytics Dashboard | Power BI | Learning |
+| 🐍 Python Mini Projects | Python | Learning |
+| 🗄️ Database Management | SQL, MySQL | Learning |
+| 🌐 Web Development | HTML, CSS, JS | Learning |
 
 </div>
-
-<br>
 
 ---
 
-<h2 align="center">CURRENTLY LEARNING</h2>
+<h2 align="center">🎯 CURRENT FOCUS</h2>
 
 <div align="center">
 
-| Technology | Focus |
-|:---:|:---|
-| Python | Programming |
-| SQL | Database Management |
-| Power BI | Data Analytics |
-| Machine Learning | AI Fundamentals |
-| JavaScript | Web Development |
+✨ Improving Programming Skills
+
+🤖 Exploring Artificial Intelligence
+
+📊 Learning Data Analytics
+
+💻 Building Real-World Projects
 
 </div>
-
-<br>
 
 ---
-
-<h2 align="center">MY GOALS</h2>
-
-<div align="center">
-
-✦ Improve Programming Skills
-
-✦ Build Real-World Projects
-
-✦ Explore Artificial Intelligence
-
-✦ Become a Skilled Software Developer
-
-</div>
-
-<br>
-
 ---
 
 <h2 align="center">GITHUB STATISTICS</h2>
