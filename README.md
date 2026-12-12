@@ -1,10 +1,10 @@
-<!-- DARK PROFILE HEADER -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:30105B,100:080810&height=220&section=header&text=VRUNDA%20VAGHASIYA&fontSize=42&fontColor=E9D5FF&fontAlignY=40&animation=fadeIn&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105E,100:090014&height=220&section=header&text=VRUNDA%20VAGHASIYA&fontSize=45&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=Aspiring%20Software%20Developer&descSize=18&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Python+Developer+in+Progress;Exploring+AI+%26+Machine+Learning;Building+My+Future+With+Code" />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Hello%2C+Welcome+To+My+Profile!;Diploma+Computer+Engineering+Student;Exploring+Python+%26+Artificial+Intelligence;Learning+Today%2C+Building+Tomorrow." />
 
 </div>
 
@@ -14,15 +14,15 @@
 
 <div align="center">
 
-💻 Computer Engineering Student
+🎓 Diploma Computer Engineering Student
+
+💻 Aspiring Software Developer
 
 🤖 Exploring Artificial Intelligence & Machine Learning
 
-🐍 Learning Python & SQL
+🌱 Learning Python, SQL & Power BI
 
-📊 Exploring Data Analytics and Power BI
-
-🚀 Turning Ideas Into Projects
+🚀 Building Projects and Learning New Technologies
 
 </div>
 
@@ -32,42 +32,39 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,mysql,vscode,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,mysql,vscode,github&theme=dark"/>
 
 </div>
 
 ---
 
-<h2 align="center">✦ WHAT I'M WORKING ON ✦</h2>
+<h2 align="center">✦ CURRENT FOCUS ✦</h2>
 
 <div align="center">
 
-| PROJECT | DESCRIPTION |
+| Area | Learning |
 |:---:|:---|
-| 📊 Data Analytics | Dashboard development |
-| 📞 Telephone Directory | Python programming project |
+| 💻 Programming | Python, C, C++ |
+| 🌐 Web Development | HTML, CSS, JavaScript |
+| 📊 Data Analytics | Power BI, SQL |
+| 🤖 AI & ML | Exploring Machine Learning |
+| 🛠️ Tools | VS Code, GitHub |
 
 </div>
 
 ---
 
-<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
+<h2 align="center">✦ MY GOALS ✦</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vrunda1221&show_icons=true&theme=transparent&title_color=C084FC&icon_color=A855F7&text_color=E5E7EB&border_color=6B21A8"/>
+✨ Improve Problem Solving
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrunda1221&layout=compact&theme=transparent&title_color=C084FC&text_color=E5E7EB&border_color=6B21A8"/>
+✨ Build Real-World Projects
 
-</div>
+✨ Explore AI & Machine Learning
 
----
-
-<h2 align="center">✦ CONTRIBUTION STREAK ✦</h2>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Vrunda1221&theme=transparent&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=E5E7EB&dates=9CA3AF&border=6B21A8"/>
+✨ Become a Skilled Developer
 
 </div>
 
@@ -75,10 +72,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:30105B,100:080810&height=120&section=footer"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Vrunda1221&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090014&title_color=B388FF&icon_color=9D65FF&text_color=FFFFFF"/>
 
-### ✨ LEARN • BUILD • GROW ✨
+<br><br>
 
-<i>Every expert was once a beginner.</i>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vrunda1221&theme=midnight-purple&hide_border=true&background=090014"/>
+
+<br><br>
+
+### ✦ Thanks For Visiting My Profile ✦
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105E,100:090014&height=120&section=footer"/>
 
 </div>
