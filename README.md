@@ -58,7 +58,7 @@
 
 ---
 
-<h2 align="center">✦ TECH STACK ✦</h2>
+<h2 align="center">✦ TECH SKILLS ✦</h2>
 
 <div align="center">
 
