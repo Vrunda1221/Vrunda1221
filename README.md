@@ -44,7 +44,6 @@
 
 | PROJECT | DESCRIPTION |
 |:---:|:---|
-| 🌸 DivyaKatha | Mythology storytelling project |
 | 📊 Data Analytics | Dashboard development |
 | 📞 Telephone Directory | Python programming project |
 
