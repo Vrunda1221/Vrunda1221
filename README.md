@@ -30,16 +30,7 @@
 </p>
 ---
 
-## 🛠️ Tools I Use
-
-- VS Code
-- GitHub
-- Power BI
-- MySQL
-
----
-
-## 🎯 My Goals
+🎯 My Goals
 
 - Improve my programming skills
 - Build real-world projects
