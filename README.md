@@ -3,35 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105E,100:090014&height=220&section=header&text=VRUNDA%20VAGHASIYA&fontSize=45&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=Aspiring%20Software%20Developer&descSize=18&descAlignY=60"/>
 
 <br>
-<br>
 
-<h2 align="center">ABOUT ME</h2>
-
-<p align="center">
-  I am Vrunda Vaghasiya, a Diploma Computer Engineering student
-  passionate about technology and software development.
-</p>
-
-<p align="center">
-  Currently exploring Python, Artificial Intelligence,
-  Machine Learning and Data Analytics.
-</p>
-
-<br>
-
-<div align="center">
-
-💻 Learning Programming
-
-🤖 Exploring AI & Machine Learning
-
-📊 Working with Power BI & SQL
-
-🚀 Building Projects and Growing Every Day
-
-</div>
-
-<br>
 
 <hr>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Hello%2C+Welcome+To+My+Profile!;Diploma+Computer+Engineering+Student;Exploring+Python+%26+Artificial+Intelligence;Learning+Today%2C+Building+Tomorrow." />
