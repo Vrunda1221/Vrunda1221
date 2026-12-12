@@ -56,6 +56,14 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrunda1221&layout=compact&theme=tokyonight" height="170"/>
 </p>
 
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Vrunda1221&theme=tokyonight&hide_border=true" />
+</p>
+
 <h3 align="center">
 ✨ Learning Every Day | Building My Future ✨
 </h3>
