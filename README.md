@@ -102,3 +102,40 @@ An AI-powered mythology storytelling project.
 *Keep Learning. Keep Building. Keep Growing.*
 
 </div>
+---
+
+<h2 align="center">⚡ MY TECH ARSENAL</h2>
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" />
+
+<br><br>
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+
+<br><br>
+
+### 🛠️ Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=github,vscode,mysql&theme=dark" />
+
+<br><br>
+
+### 📊 Data & Analytics
+
+<img src="https://img.shields.io/badge/Power%20BI-Learning-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+
+</div>
+
+---
+
+<div align="center">
+
+✨ Always Learning Something New ✨
+
+</div>
