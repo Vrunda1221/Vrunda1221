@@ -66,3 +66,10 @@ An AI-powered mythology storytelling project.
 <div align="center">
   <img src="https://raw.githubusercontent.com/Vrunda1221/Vrunda1221/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
 </div>
+<h2 align="center">⚡ MY CODING ACTIVITY</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vrunda1221&bg_color=0d1117&color=bc8cff&line=8a2be2&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
