@@ -9,6 +9,20 @@
 </div>
 
 ---
+---
+
+## 👩‍💻 ABOUT ME
+
+- 🎓 Computer Engineering Diploma Student
+- 💻 Learning Python, C & C++
+- 📊 Exploring Data Analytics and Power BI
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 🌐 Building creative web development projects
+- 🚀 Dreaming of becoming a successful tech innovator
+
+**My Goal:** Learn, Build, Innovate and Create Something Amazing!
+
+---
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <div align="center">
