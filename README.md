@@ -9,17 +9,54 @@
 </div>
 
 ---
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-## ✦ ABOUT ME
+<div align="center">
 
-```yaml
-Name: Vrunda Vaghasiya
-Education: Diploma Computer Engineering
-Role: Aspiring Developer
-Interests:
-  - Artificial Intelligence
-  - Machine Learning
-  - Data Analytics
-  - Web Development
-  - Robotics
-Goal: Build something extraordinary.
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 📊 Data Analytics Dashboard
+
+Exploring data visualization and interactive dashboards using Power BI.
+
+**Status:** Learning & Building
+
+</td>
+
+<td width="50%" align="center">
+
+### 🐍 Python Projects
+
+Developing Python programs and improving problem-solving skills.
+
+**Status:** In Progress
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🌐 Web Development
+
+Creating responsive and creative websites using HTML, CSS and JavaScript.
+
+**Status:** Exploring
+
+</td>
+
+<td width="50%" align="center">
+
+### 🤖 DivyaKatha AI
+
+An AI-powered mythology storytelling project.
+
+**Status:** In Development
+
+</td>
+</tr>
+</table>
+
+</div>
