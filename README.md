@@ -61,33 +61,8 @@ An AI-powered mythology storytelling project.
 
 </div>
 
-name: Generate 3D Contribution Graph
+<h2 align="center">🌌 3D CONTRIBUTION GRAPH</h2>
 
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Generate 3D Graph
-        uses: yoshi389111/github-profile-3d-contrib@0.7.1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Commit Graph
-        run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A
-          git commit -m "Generate 3D contribution graph" || exit 0
-          git push
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Vrunda1221/Vrunda1221/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
+</div>
