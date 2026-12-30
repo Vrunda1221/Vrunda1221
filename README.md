@@ -73,3 +73,32 @@ An AI-powered mythology storytelling project.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vrunda1221&bg_color=0d1117&color=bc8cff&line=8a2be2&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </div>
+---
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/Vrunda1221">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Vrunda1221&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+*Keep Learning. Keep Building. Keep Growing.*
+
+</div>
